@@ -75,12 +75,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-IN"
       className={`${geistSans.variable} ${geistMono.variable} ${instrument.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-bg text-ink">
-        {/* Monetag Multitag — renders as a real <script> tag in the HTML source, which is what Monetag's verification reads. */}
+      <head>
+        {/* Monetag Multitag — must sit inside <head>; their checker only scans that part of the source. */}
         <script
           id="monetag-multitag"
           dangerouslySetInnerHTML={{ __html: MONETAG_MULTITAG }}
         />
+      </head>
+      <body className="flex min-h-full flex-col bg-bg text-ink">
         <SiteJsonLd />
         <GoogleAnalytics />
         <PushServiceWorker />
