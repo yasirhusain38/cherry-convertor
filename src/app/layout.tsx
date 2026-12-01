@@ -65,10 +65,6 @@ export const metadata: Metadata = {
   },
 };
 
-// Monetag Multitag loader. Kept verbatim from the Monetag dashboard snippet.
-const MONETAG_MULTITAG =
-  "(function(s){s.dataset.zone='12396062',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))";
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -78,8 +74,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         {/* Monetag Multitag — must sit inside <head>; their checker only scans that part of the source. */}
         <script
-          id="monetag-multitag"
-          dangerouslySetInnerHTML={{ __html: MONETAG_MULTITAG }}
+          src="https://quge5.com/88/tag.min.js"
+          data-zone="318679"
+          async
+          data-cfasync="false"
         />
       </head>
       <body className="flex min-h-full flex-col bg-bg text-ink">
