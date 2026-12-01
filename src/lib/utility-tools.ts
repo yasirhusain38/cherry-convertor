@@ -588,8 +588,11 @@ export const UTILITY_TOOLS: ToolDef[] = [
     "Edit  /  Border",
     "Add a border to a photo",
     "Pick width and colour. The frame is extra pixels, not a CSS overlay.",
-    ["photo border", "add border to image", "picture frame"],
-    [{ q: "Polaroid?", a: "Use a thick light border; this tool does not draw a caption strip." }],
+    ["photo border maker", "photo border", "add border to image", "picture frame"],
+    [
+      { q: "Polaroid?", a: "Use a thick light border; this tool does not draw a caption strip." },
+      { q: "Passport frame?", a: "Use Passport photo maker for millimetres and a print sheet. This border is extra pixels, not an official photo size." },
+    ],
     ["rounded-image", "meme-generator", "add-watermark"],
   ),
   t(

@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-10-05T14:54:33.811Z",
+  "note": "HTTP status is 200 for generated routes. Redirects in next.config.ts are not pages and are not listed. lastmod is omitted from the sitemap on purpose.",
+  "summary": {
+    "urls": 1307,
+    "sitemap": 936,
+    "indexable": 1306,
+    "orphans": 0,
+    "duplicateTitles": 0,
+    "gscDiscoveredMatched": 707,
+    "gscDiscoveredStillInSitemap": 398,
+    "byClass": {
+      "A": 539,
+      "B": 397,
+      "C": 112,
+      "D": 258,
+      "E": 1
+    }
+  }
+}

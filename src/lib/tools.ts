@@ -317,7 +317,7 @@ export const TOOLS: ToolDef[] = [
     h1: "Resize image to 20KB online, on this device",
     lede:
       "SSC, banking, and many state forms reject a JPEG over 20 KB. Drop the photo; this tab compresses until the file is 20 KB or smaller.",
-    metaTitle: "Resize image to 20KB (SSC / form cap) — No Upload – Cherry Converter",
+    metaTitle: "Resize image to 20KB",
     metaDescription:
       "Resize a photo to 20KB for SSC, IBPS, and government forms. Browser-only JPEG. No upload. No account.",
     keywords: [
@@ -811,7 +811,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Documents  /  PAN",
     h1: "PAN card photo resizer — 2.5 × 3.5 cm",
     lede: "NSDL / Protean style portrait with a white field. Export a small JPEG that clears the 20–50 KB window.",
-    metaTitle: "PAN Card Photo Resizer Online Free – Cherry Converter",
+    metaTitle: "NSDL PAN photo resizer",
     metaDescription:
       "Resize a photo for PAN card e-KYC: 2.5×3.5 cm, white background, under 50 KB. Runs locally in your browser.",
     keywords: ["pan card photo resizer", "pan photo size", "pan card photo 50kb"],
@@ -1319,9 +1319,9 @@ export const TOOLS: ToolDef[] = [
     category: "documents",
     mode: "photo",
     kicker: "Pakistan  /  CNIC",
-    h1: "Pakistan CNIC photo resizer — NADRA style",
+    h1: "Pakistan CNIC photo size",
     lede: "Colour portrait for NADRA / ID uploads. White background, small JPEG for e-tokens.",
-    metaTitle: "Pakistan CNIC Photo Size Online Free – Cherry Converter",
+    metaTitle: "Pakistan CNIC photo size",
     metaDescription:
       "Resize a Pakistan CNIC / NADRA photo in your browser. White background, under 50KB. No upload.",
     keywords: ["cnic photo size", "nadra photo", "pakistan id photo"],
@@ -1336,7 +1336,7 @@ export const TOOLS: ToolDef[] = [
         a: "No. Crop and file size only. NADRA issues the card.",
       },
     ],
-    related: ["aadhaar-photo-resizer", "bangladesh-nid-photo", "resize-image-to-50kb"],
+    related: ["pakistan-driving-licence-photo", "bangladesh-nid-photo", "resize-image-to-50kb"],
   },
   {
     slug: "bangladesh-nid-photo",
@@ -1344,10 +1344,10 @@ export const TOOLS: ToolDef[] = [
     category: "documents",
     mode: "photo",
     kicker: "Bangladesh  /  NID",
-    h1: "Bangladesh NID photo resizer online, on this device",
+    h1: "Bangladesh NID photo size",
     lede:
       "Many e-services want a small square JPEG (this page: 300×300, 50 KB cap), white background. Confirm the circular. Not a NID issuer.",
-    metaTitle: "Bangladesh NID photo (300×300, 50 KB) — No Upload – Cherry Converter",
+    metaTitle: "Bangladesh NID photo size",
     metaDescription:
       "Resize a Bangladesh NID / voter photo: 300×300 JPEG under 50 KB. Browser-only. Confirm the portal. No upload.",
     keywords: [
@@ -1384,7 +1384,7 @@ export const TOOLS: ToolDef[] = [
         a: "Export JPEG. Many e-service forms reject PNG and HEIC even at 300×300.",
       },
     ],
-    related: ["pakistan-cnic-photo", "aadhaar-photo-resizer", "resize-image-to-50kb"],
+    related: ["bangladesh-nid-photocopy-size", "nid-card-resize", "pakistan-cnic-photo"],
   },
   {
     slug: "nigeria-nin-photo",
@@ -1463,9 +1463,9 @@ export const TOOLS: ToolDef[] = [
     category: "documents",
     mode: "photo",
     kicker: "Malaysia  /  MyKad",
-    h1: "Malaysia MyKad photo resizer",
+    h1: "MyKad photo size",
     lede: "JPN-style colour portrait. White background, no heavy shadows.",
-    metaTitle: "Malaysia MyKad Photo Size Online Free – Cherry Converter",
+    metaTitle: "MyKad size",
     metaDescription:
       "Resize a MyKad photo in your browser. White background. No upload. Free.",
     keywords: ["mykad size", "mykad photo", "malaysia ic photo", "jpn photo size"],
@@ -1612,7 +1612,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Kenya  /  ID",
     h1: "Kenya national ID / Huduma photo",
     lede: "Colour portrait for Kenyan ID enrolment. White background, recent photo.",
-    metaTitle: "Kenya National ID Photo Online Free – Cherry Converter",
+    metaTitle: "Kenya ID photo",
     metaDescription:
       "Resize a Kenya national ID photo in your browser. 35×45 mm, white background. No upload.",
     keywords: ["kenya id photo", "huduma photo", "kenya national id photo size"],
@@ -1949,9 +1949,9 @@ export const TOOLS: ToolDef[] = [
     kicker: "Sweden  /  ID",
     h1: "Sweden passport / national ID photo (35×45 mm)",
     lede: "Swedish biometric 35×45 mm. Light grey background.",
-    metaTitle: "Sweden Passport Photo 35x45mm Free – Cherry Converter",
+    metaTitle: "Sweden ID Photo 35x45mm Free – Cherry Converter",
     metaDescription:
-      "Make a 35×45 mm Swedish ID or passport photo in your browser. No upload.",
+      "Make a 35×45 mm Swedish ID photo in your browser. The passport page is separate. No upload.",
     keywords: ["passfoto sverige", "sweden passport photo"],
     photoPreset: "se-id",
     faqs: [{ q: "Same as Schengen visa?", a: "The millimetres match. This page is worded for Swedish ID/passport." }],
@@ -1965,9 +1965,9 @@ export const TOOLS: ToolDef[] = [
     kicker: "Switzerland  /  ID",
     h1: "Switzerland identity card / passport photo (35×45 mm)",
     lede: "Swiss biometric 35×45 mm. Uniform light background.",
-    metaTitle: "Switzerland Passport Photo 35x45mm Free – Cherry Converter",
+    metaTitle: "Switzerland ID Photo 35x45mm Free – Cherry Converter",
     metaDescription:
-      "Make a 35×45 mm Swiss ID or passport photo in your browser. No upload.",
+      "Make a 35×45 mm Swiss ID photo in your browser. The passport page is separate. No upload.",
     keywords: ["passfoto schweiz", "switzerland passport photo", "foto identitatskarte"],
     photoPreset: "ch-id",
     faqs: [{ q: "Grey background?", a: "A uniform light grey is safest for Swiss biometric photos." }],
@@ -2045,7 +2045,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Israel  /  ID",
     h1: "Israel teudat zehut / passport photo (35×45 mm)",
     lede: "Biometric 35×45 mm frame used for Israeli ID and many passport applications.",
-    metaTitle: "Israel Passport Photo 35x45mm Free – Cherry Converter",
+    metaTitle: "Israel ID Photo 35x45mm Free – Cherry Converter",
     metaDescription:
       "Make a 35×45 mm Israeli ID or passport photo in your browser. No upload.",
     keywords: ["israel passport photo", "teudat zehut photo"],
@@ -2345,7 +2345,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Austria  /  ID",
     h1: "Austria Personalausweis / passport photo (35×45 mm)",
     lede: "Austrian biometric 35×45 mm. Light grey background.",
-    metaTitle: "Austria Passport Photo 35x45mm Free – Cherry Converter",
+    metaTitle: "Austria ID Photo 35x45mm Free – Cherry Converter",
     metaDescription: "Make a 35×45 mm Austrian ID or passport photo in your browser. No upload.",
     keywords: ["passfoto osterreich", "austria passport photo"],
     photoPreset: "at-id",
@@ -2360,7 +2360,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Greece  /  ID",
     h1: "Greece tautotita / passport photo (35×45 mm)",
     lede: "Greek identity card and passport 35×45 mm colour photo.",
-    metaTitle: "Greece Passport Photo 35x45mm Free – Cherry Converter",
+    metaTitle: "Greece ID Photo 35x45mm Free – Cherry Converter",
     metaDescription: "Make a 35×45 mm Greek ID or passport photo in your browser. No upload.",
     keywords: ["greece passport photo", "tautotita photo", "φωτογραφια ταυτοτητα"],
     photoPreset: "gr-id",
@@ -3370,7 +3370,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Pakistan  /  Licence",
     h1: "Pakistan driving licence photo (35×45 mm)",
     lede: "Provincial licence portrait. White background, often 20–50 KB.",
-    metaTitle: "Pakistan Driving Licence Photo Free – Cherry Converter",
+    metaTitle: "Driving licence photo Pakistan",
     metaDescription: "Resize a Pakistani driving licence photo in your browser. 35×45 mm, 50 KB cap. No upload.",
     keywords: [
       "driving licence photo pakistan",
@@ -3557,7 +3557,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Iran  /  Passport",
     h1: "Iran ID / passport photo (4×6 cm)",
     lede: "40×60 mm colour photo. White background.",
-    metaTitle: "Iran Passport Photo 4x6cm Free – Cherry Converter",
+    metaTitle: "Iran ID Photo 4x6cm Free – Cherry Converter",
     metaDescription: "Make a 4×6 cm Iranian ID or passport photo in your browser. No upload.",
     keywords: ["iran passport photo", "عکس گذرنامه"],
     photoPreset: "ir-id",
@@ -3900,14 +3900,14 @@ export const TOOLS: ToolDef[] = [
     category: "documents",
     mode: "photo",
     kicker: "India  /  Ration",
-    h1: "Ration card / e-PDS photo resizer",
+    h1: "Ration card photo size",
     lede: "State ration-card portrait. White background, usually under 50 KB.",
-    metaTitle: "Ration Card Photo Size 50KB Free – Cherry Converter",
+    metaTitle: "Ration card photo size",
     metaDescription: "Resize a ration-card photo in your browser. 35×45 mm, 50 KB. No upload.",
     keywords: ["ration card photo size", "epds photo 50kb", "ration card photograph"],
     photoPreset: "in-ration",
     faqs: [{ q: "Aadhaar instead?", a: "Many PDS portals accept the same 35×45 mm crop. Use Aadhaar page if the form says UIDAI." }],
-    related: ["aadhaar-photo-resizer", "india-voter-id-photo", "compress-ration-card"],
+    related: ["ration-card-family-photo-size", "compress-ration-card", "aadhaar-photo-resizer"],
   },
   {
     slug: "norway-driving-licence-photo",
@@ -5552,7 +5552,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Yemen  /  ID",
     h1: "Yemen ID / passport photo (4×6 cm)",
     lede: "40×60 mm colour photo. White background.",
-    metaTitle: "Yemen Passport Photo 4x6cm Free – Cherry Converter",
+    metaTitle: "Yemen ID Photo 4x6cm Free – Cherry Converter",
     metaDescription: "Make a 4×6 cm Yemeni ID or passport photo in your browser. No upload.",
     keywords: ["yemen passport photo", "صورة جواز اليمن"],
     photoPreset: "ye-id",
@@ -5640,7 +5640,7 @@ export const TOOLS: ToolDef[] = [
     h1: "Compress PDF to 2MB online, on this device",
     lede:
       "Visa, university, and bank portals often reject a file over 2 MB. Drop a PDF or page photos. This tab rebuilds a PDF at or under 2 MB. No account.",
-    metaTitle: "Compress PDF to 2MB (portal cap) — No Upload – Cherry Converter",
+    metaTitle: "Compress PDF to 2MB",
     metaDescription:
       "Compress a PDF to 2MB for visa and university uploads. Browser-only. No account. Confirm the form if the cap is 1 MB or 500 KB.",
     keywords: [
@@ -5747,7 +5747,7 @@ export const TOOLS: ToolDef[] = [
     h1: "Compress PDF to 500KB online, on this device",
     lede:
       "KYC and university forms often cap a file at 500 KB. Drop a PDF or page photos. This tab rebuilds a PDF at or under 500 KB.",
-    metaTitle: "Compress PDF to 500KB (KYC cap) — No Upload – Cherry Converter",
+    metaTitle: "Compress PDF to 500KB",
     metaDescription:
       "Compress a PDF to 500KB for KYC and university forms. Browser-only. No account. Confirm the circular if the cap is tighter.",
     keywords: ["compress pdf to 500kb", "pdf 500kb", "pdf under 500kb", "reduce pdf 500kb"],
@@ -5789,7 +5789,7 @@ export const TOOLS: ToolDef[] = [
     h1: "Compress PDF to 1MB online, on this device",
     lede:
       "Email and many visa checklists stop at 1 MB per file. Drop a PDF. This tab is a PDF size reducer to 1 MB — processing stays on this device.",
-    metaTitle: "Compress PDF to 1MB (email / visa cap) — No Upload – Cherry Converter",
+    metaTitle: "Compress PDF to 1MB",
     metaDescription:
       "Compress a PDF to 1MB for visa and email attachments. Browser-only. No account. Use 2 MB when the checklist allows it.",
     keywords: ["compress pdf to 1mb", "pdf size reducer 1 mb", "pdf under 1mb", "reduce pdf 1mb"],
@@ -6250,12 +6250,12 @@ export const TOOLS: ToolDef[] = [
     kicker: "India  /  Caste",
     h1: "Compress an SC / ST / OBC caste certificate",
     lede: "Exam, job, and scholarship portals. Default cap 200 KB.",
-    metaTitle: "Compress Caste Certificate PDF Free – Cherry Converter",
+    metaTitle: "Compress caste certificate",
     metaDescription: "Compress a caste certificate in your browser for exam and job uploads. No upload.",
     keywords: ["compress caste certificate", "obc certificate pdf size", "sc st certificate compressor"],
     documentSpecId: "compress-caste-certificate",
     faqs: [{ q: "Colour stamp?", a: "Photograph in good light. Raise the cap to 500 KB if a seal is faint." }],
-    related: ["compress-ews-certificate", "compress-income-certificate", "compress-domicile-certificate"],
+    related: ["compress-ews-certificate", "compress-ration-card", "compress-passbook"],
   },
   {
     slug: "compress-domicile-certificate",
@@ -6415,7 +6415,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Banking  /  Passbook",
     h1: "Compress passbook page scans",
     lede: "KYC and visa proof of funds. Drop each page in order. Default cap 1 MB.",
-    metaTitle: "Compress Passbook PDF Free – Cherry Converter",
+    metaTitle: "Compress passbook PDF",
     metaDescription: "Compress passbook scans in your browser for KYC and visa uploads. No upload.",
     keywords: ["compress passbook", "passbook pdf size", "bank passbook compressor"],
     documentSpecId: "compress-passbook",
@@ -6971,7 +6971,7 @@ export const TOOLS: ToolDef[] = [
     h1: "UAE labour card photo online, on this device",
     lede:
       "MOHRE-style 35×45 mm JPEG. Many portals cap the file at 100 KB, white background. Confirm on the form.",
-    metaTitle: "UAE labour card photo (35×45 mm, 100 KB) — No Upload – Cherry Converter",
+    metaTitle: "UAE labour card photo",
     metaDescription:
       "Resize a UAE labour / MOHRE photo: 35×45 mm, often 100 KB. Browser-only. Confirm the portal. No upload.",
     keywords: ["uae labour card photo", "mohre photo size", "uae work permit photo"],
@@ -7020,9 +7020,9 @@ export const TOOLS: ToolDef[] = [
     kicker: "Saudi Arabia  /  Licence",
     h1: "Saudi driving licence photo (4×6 cm)",
     lede: "Absher / traffic 40×60 mm colour portrait.",
-    metaTitle: "Saudi Driving Licence Photo 4x6cm Free – Cherry Converter",
+    metaTitle: "Saudi driving license photo",
     metaDescription: "Make a 4×6 cm Saudi driving licence photo in your browser. No upload.",
-    keywords: ["saudi driving licence photo", "رخصة قيادة السعودية"],
+    keywords: ["saudi driving license photo", "saudi driving licence photo", "saudi driving license picture", "رخصة قيادة السعودية"],
     photoPreset: "sa-driving",
     faqs: [{ q: "Iqama or licence?", a: "Both are 4×6 cm. This page is worded for the driving licence." }],
     related: ["saudi-iqama-photo", "saudi-national-id-photo", "uae-driving-licence-photo"],
@@ -7455,7 +7455,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Edit  /  DPI",
     h1: "Change image DPI (72, 150, 300)",
     lede: "Rewrite JPEG / PNG density metadata, or resample so a print size holds at the new DPI. No server, no install.",
-    metaTitle: "Image DPI Changer Online Free – Cherry Converter",
+    metaTitle: "DPI converter",
     metaDescription:
       "Change image DPI to 72, 150, or 300 in your browser. Update metadata or resample for print. Free and private.",
     keywords: [
@@ -7586,7 +7586,7 @@ export const TOOLS: ToolDef[] = [
     kicker: "Edit  /  B&W",
     h1: "Convert a photo to black and white",
     lede: "One-click grayscale plus brightness and contrast. Search the output format you need.",
-    metaTitle: "Black and White Photo Converter Free – Cherry Converter",
+    metaTitle: "Black and white converter",
     metaDescription:
       "Turn any photo black and white in your browser. Adjust contrast, export any format. No upload.",
     keywords: ["black and white converter", "grayscale photo", "photo to bw"],
@@ -8086,14 +8086,24 @@ export function getRelated(slugs: string[]): ToolDef[] {
 
 export function popularTools(): ToolDef[] {
   const slugs = [
-    "heic-to-jpg",
+    "bangladesh-nid-photocopy-size",
+    "india-ration-card-photo",
+    "compress-caste-certificate",
+    "pakistan-cnic-photo",
     "compress-pdf-to-2mb",
+    "compress-pdf-to-500kb",
+    "bangladesh-nid-photo",
+    "uae-labour-card-photo",
+    "pakistan-driving-licence-photo",
+    "resize-image-to-20kb",
+    "saudi-driving-licence-photo",
+    "kenya-id-photo",
+    "heic-to-jpg",
     "pdf-merger",
     "us-visa-photo-ds-160",
     "us-passport-photo",
     "compress-image",
     "resize-image-to-50kb",
-    "resize-image-to-20kb",
     "compress-bank-statement",
     "emirates-id-photo",
     "uk-passport-photo",

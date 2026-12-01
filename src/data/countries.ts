@@ -118,13 +118,6 @@ export const COUNTRIES: CountryHub[] = [
     "35×45 mm international passport photos.",
     ["compress-pdf"],
   ),
-  hub(
-    "schengen",
-    "Schengen Area",
-    EU,
-    "One 35×45 mm visa photo spec used across Germany, France, Spain, Italy, the Netherlands, and more.",
-    ["compress-pdf-to-2mb"],
-  ),
   hub("serbia", "Serbia", EU, "35×45 mm ID, passport, and vozačka photos."),
   hub("slovakia", "Slovakia", EU, "Občiansky preukaz and vodičský preukaz photos at 35×45 mm."),
   hub("slovenia", "Slovenia", EU, "Osebna izkaznica and passport photos at 35×45 mm."),

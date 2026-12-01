@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CountryCatalog } from "@/components/CountryCatalog";
 import { COUNTRIES, getCountry } from "@/data/countries";
 import { specsForCountry } from "@/data/photo-specs";
 import { regionSlugFromName } from "@/data/regions";
 import { financeToolsForCountry } from "@/data/finance-tools";
 import {
+  COUNTRY_FINANCE_SLUGS,
   bankingToolsForCountry,
   nearbyCountries,
   photoToolsForCountry,
   supportingToolsForCountry,
 } from "@/lib/country-tools";
+import { absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return COUNTRIES.map((country) => ({ country: country.slug }));
@@ -31,6 +34,12 @@ export async function generateMetadata({
     title: `${country.name} Document Photo Tools Free`,
     description: country.blurb,
     alternates: { canonical: `/countries/${country.slug}` },
+    openGraph: {
+      title: `${country.name} document tools`,
+      description: country.blurb,
+      url: absoluteUrl(`/countries/${country.slug}`),
+      type: "website",
+    },
   };
 }
 
@@ -43,8 +52,13 @@ export default async function CountryPage({
   const country = getCountry(slug);
   if (!country) notFound();
   const photos = photoToolsForCountry(country.slug);
-  const banking = bankingToolsForCountry(country);
-  const supporting = supportingToolsForCountry(country);
+  const localFinanceSlugs = new Set(COUNTRY_FINANCE_SLUGS[country.slug] ?? []);
+  const banking = bankingToolsForCountry(country).filter(
+    (tool) => localFinanceSlugs.has(tool.slug) || tool.slug === "compress-bank-statement",
+  );
+  const supporting = supportingToolsForCountry(country).filter(
+    (tool) => country.toolSlugs.includes(tool.slug) || tool.slug === "compress-pdf",
+  );
   const finance = financeToolsForCountry(country.slug);
   const specs = [...specsForCountry(country.slug)].sort((a, b) => a.document.localeCompare(b.document));
   const nearby = nearbyCountries(country);
@@ -54,6 +68,14 @@ export default async function CountryPage({
     <>
       <section className="border-b border-[var(--line)]">
         <div className="container-page py-14">
+          <Breadcrumbs
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Countries", href: "/countries" },
+              ...(regionSlug ? [{ label: country.region, href: `/regions/${regionSlug}` }] : []),
+              { label: country.name },
+            ]}
+          />
           <p className="label">
             {regionSlug ? (
               <Link href={`/regions/${regionSlug}`} className="text-brand no-underline">
@@ -68,6 +90,12 @@ export default async function CountryPage({
           <p className="mt-6 flex flex-wrap gap-5 text-sm">
             <Link href="/countries" className="text-brand">
               All countries
+            </Link>
+            <Link href="/finance" className="text-brand">
+              Finance calculators
+            </Link>
+            <Link href="/tools#documents" className="text-brand">
+              Photo tools
             </Link>
             {regionSlug ? (
               <Link href={`/regions/${regionSlug}`} className="text-brand">

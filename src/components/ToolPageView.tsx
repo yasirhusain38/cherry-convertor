@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { PresetTracker } from "@/components/PresetTracker";
 import { RelatedTools } from "@/components/RelatedTools";
@@ -5,7 +6,7 @@ import { ToolWorkspace } from "@/components/tools/ToolWorkspace";
 import { getDocumentSpec } from "@/data/document-specs";
 import { getPhotoSpec, photoPixels } from "@/data/photo-specs";
 import { getLandingCopy } from "@/data/tool-landing-copy";
-import type { ToolDef, ToolMode } from "@/lib/tools";
+import { CATEGORIES, type ToolDef, type ToolMode } from "@/lib/tools";
 
 const PHOTO_EDITOR_MODES = new Set<ToolMode>([
   "photo",
@@ -39,6 +40,17 @@ export function ToolPageView({ tool }: { tool: ToolDef }) {
     "Download from this device. Nothing is uploaded.",
   ];
   const editor = PHOTO_EDITOR_MODES.has(tool.mode);
+  const family = CATEGORIES.find((item) => item.id === tool.category);
+  const crumbs = (
+    <Breadcrumbs
+      items={[
+        { label: "Home", href: "/" },
+        { label: "Tools", href: "/tools" },
+        { label: family?.label ?? tool.category, href: `/tools#${tool.category}` },
+        { label: tool.name },
+      ]}
+    />
+  );
 
   return (
     <>
@@ -47,6 +59,7 @@ export function ToolPageView({ tool }: { tool: ToolDef }) {
         <section className="flex min-h-[calc(100dvh-4.25rem)] flex-col border-b border-[var(--line)]">
           <div className="flex shrink-0 items-end justify-between gap-4 px-4 py-3 md:px-6">
             <div className="min-w-0">
+              {crumbs}
               <p className="label">{tool.kicker}</p>
               <h1 className="display mt-1 truncate text-xl md:text-2xl">{tool.h1}</h1>
             </div>
@@ -59,6 +72,7 @@ export function ToolPageView({ tool }: { tool: ToolDef }) {
       ) : (
         <section className="flex min-h-[100dvh] flex-col border-b border-[var(--line)]">
           <div className="container-page py-8 md:py-10">
+            {crumbs}
             <p className="label">{tool.kicker}</p>
             <h1 className="display mt-4 max-w-4xl text-3xl md:text-5xl">{tool.h1}</h1>
             {tool.lede ? (

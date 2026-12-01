@@ -66,23 +66,23 @@ export function Footer() {
           <p className="label mb-4">Start</p>
           <ul className="grid gap-2 text-sm text-[var(--ink-soft)]">
             <li>
-              <Link href="/tools/resize-image-to-50kb" className="hover:text-brand">
-                Resize to 50KB
+              <Link href="/tools/bangladesh-nid-photocopy-size" className="hover:text-brand">
+                NID photocopy size
               </Link>
             </li>
             <li>
-              <Link href="/tools/passport-photo-maker" className="hover:text-brand">
-                Passport photo
+              <Link href="/tools/india-ration-card-photo" className="hover:text-brand">
+                Ration card photo
               </Link>
             </li>
             <li>
-              <Link href="/tools/pdf-merger" className="hover:text-brand">
-                Merge PDF
+              <Link href="/tools/compress-pdf-to-2mb" className="hover:text-brand">
+                Compress PDF to 2MB
               </Link>
             </li>
             <li>
-              <Link href="/tools/qr-code-generator" className="hover:text-brand">
-                QR code
+              <Link href="/tools/pakistan-cnic-photo" className="hover:text-brand">
+                CNIC photo
               </Link>
             </li>
           </ul>

@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { Header } from "@/components/Header";
+import { PushServiceWorker } from "@/components/PushServiceWorker";
 import { Intro } from "@/components/motion/Intro";
 import { PageCurtain } from "@/components/motion/PageCurtain";
 import { SiteCursor } from "@/components/motion/SiteCursor";
@@ -55,9 +56,6 @@ export const metadata: Metadata = {
     follow: true,
   },
   themeColor: "#F2013F",
-  alternates: {
-    canonical: "/",
-  },
   icons: {
     icon: [
       { url: absoluteUrl("/favicon-192x192.png"), sizes: "192x192", type: "image/png" },
@@ -76,6 +74,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col bg-bg text-ink">
         <SiteJsonLd />
         <GoogleAnalytics />
+        <PushServiceWorker />
         <SiteCursor />
         <Intro />
         <PageCurtain />

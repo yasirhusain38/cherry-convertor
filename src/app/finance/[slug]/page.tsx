@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq, faqJsonLd } from "@/components/Faq";
 import { PresetTracker } from "@/components/PresetTracker";
 import { FinanceTool } from "@/components/tools/FinanceTool";
@@ -68,6 +69,13 @@ export default async function FinanceSlugPage({
       />
       <section className="border-b border-[var(--line)]">
         <div className="container-page py-14 md:py-20">
+          <Breadcrumbs
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Finance", href: "/finance" },
+              { label: tool.name },
+            ]}
+          />
           <p className="label">{tool.kicker}</p>
           <h1 className="display mt-5 max-w-4xl text-4xl md:text-7xl">{tool.h1}</h1>
           {tool.lede ? (

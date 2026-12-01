@@ -374,10 +374,14 @@ export function getFinanceTool(slug: string): FinanceTool | undefined {
   return FINANCE_TOOLS.find((item) => item.slug === slug);
 }
 
+const SHARED_FINANCE = ["currency-converter", "loan-emi-calculator"];
+
 export function financeToolsForCountry(countrySlug: string): FinanceTool[] {
   const local = FINANCE_TOOLS.filter((item) => item.countrySlug === countrySlug);
-  const global = FINANCE_TOOLS.filter((item) => item.countrySlug === "global");
-  return [...local, ...global];
+  const shared = FINANCE_TOOLS.filter(
+    (item) => SHARED_FINANCE.includes(item.slug) && !local.some((row) => row.slug === item.slug),
+  );
+  return [...local, ...shared];
 }
 
 export function financeCountries(): string[] {

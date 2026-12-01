@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FinanceExplorer } from "@/components/FinanceExplorer";
 import { PageIntro } from "@/components/PageIntro";
 
@@ -16,7 +17,9 @@ export default function FinanceIndexPage() {
         kicker="Finance"
         title="Calculators by country"
         lede="EMI, tax, GST/VAT, mortgage, stamp duty, and retirement maths — on this device. Tax slabs are estimates; confirm before you file."
-      />
+      >
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Finance" }]} />
+      </PageIntro>
       <FinanceExplorer />
     </>
   );

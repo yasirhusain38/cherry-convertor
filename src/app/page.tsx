@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Marquee } from "@/components/Marquee";
 import { CountUp } from "@/components/motion/CountUp";
@@ -6,6 +7,18 @@ import { Reveal } from "@/components/motion/Reveal";
 import { ToolCard } from "@/components/ToolCard";
 import { SITE } from "@/lib/site";
 import { CATEGORIES, popularTools } from "@/lib/tools";
+
+export const metadata: Metadata = {
+  title: { absolute: "Cherry Converter — Free image tools, processed in your browser" },
+  description: SITE.description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Cherry Converter — Free image tools, processed in your browser",
+    description: SITE.description,
+    url: SITE.url,
+    type: "website",
+  },
+};
 
 const STATS = [
   { k: "730+", v: "Dedicated tools" },
@@ -137,6 +150,43 @@ export default function Home() {
       <section className="container-page py-24">
         <p className="label">03  /  Document stack</p>
         <h2 className="display mt-3 text-4xl md:text-6xl">India + international</h2>
+        <p className="mt-14 label">Browse</p>
+        <div className="mt-4 flex flex-wrap gap-3 text-sm">
+          {[
+            ["/tools", "All tools"],
+            ["/tools#compress", "Compression"],
+            ["/tools#documents", "Photo tools"],
+            ["/tools#pdf", "PDF"],
+            ["/tools#convert", "Conversion"],
+            ["/finance", "Finance"],
+            ["/countries", "Countries"],
+            ["/regions", "Regions"],
+          ].map(([href, label]) => (
+            <Link key={href} href={href} className="rounded-full border border-[var(--line)] px-4 py-2 no-underline hover:border-brand hover:text-brand">
+              {label}
+            </Link>
+          ))}
+        </div>
+        <p className="mt-14 label">Opened most, last 3 months</p>
+        <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          {[
+            { href: "/tools/bangladesh-nid-photocopy-size", place: "Bangladesh", t: "NID photocopy", d: "The size editor people already find" },
+            { href: "/tools/india-ration-card-photo", place: "India", t: "Ration card photo", d: "Family photo size for the card" },
+            { href: "/tools/compress-caste-certificate", place: "India", t: "Caste certificate", d: "PDF under the portal cap" },
+            { href: "/tools/pakistan-cnic-photo", place: "Pakistan", t: "CNIC photo", d: "ID portrait, on this device" },
+            { href: "/tools/compress-pdf-to-2mb", place: "PDF", t: "Compress to 2MB", d: "Visa and university uploads" },
+            { href: "/tools/compress-pdf-to-500kb", place: "PDF", t: "Compress to 500KB", d: "KYC and form caps" },
+            { href: "/tools/uae-labour-card-photo", place: "UAE", t: "Labour card photo", d: "The photo the labour file asks for" },
+            { href: "/tools/resize-image-to-20kb", place: "Forms", t: "Resize to 20KB", d: "SSC and exam JPEG caps" },
+          ].map((item) => (
+            <Link key={item.href} href={item.href} className="card card-hover flex h-full flex-col p-6 no-underline">
+              <p className="label">{item.place}</p>
+              <h3 className="display mt-8 text-3xl">{item.t}</h3>
+              <p className="mt-3 flex-1 text-sm leading-6 text-[var(--ink-soft)]">{item.d}</p>
+              <p className="mt-8 text-xs tracking-[0.16em] text-brand uppercase">Open tool →</p>
+            </Link>
+          ))}
+        </div>
         <p className="mt-14 label">Photo sizes</p>
         <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {[

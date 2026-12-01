@@ -97,7 +97,6 @@ export const EXTRA_PHOTO_SPECS: PhotoSpec[] = EXTRA.map((row) => ({
   dpi: 300,
   widthPx: Math.round((row[4] / 25.4) * 300),
   heightPx: Math.round((row[5] / 25.4) * 300),
-  maxKB: 240,
   background: row[6],
   backgroundLabel: row[6] === "#FFFFFF" ? "White" : "Light grey",
   notes: `${row[1]} passport-style ${row[4]}×${row[5]} mm. Confirm the current embassy leaflet. Processed on this device.`,
@@ -118,7 +117,7 @@ export const EXTRA_PHOTO_TOOLS: ToolDef[] = EXTRA.map((row) => ({
   faqs: [
     {
       q: "Is this the official size?",
-      a: "It follows the common ICAO 35×45 mm (or the mm listed). Embassies update leaflets — confirm before you print.",
+      a: `The crop is ${row[4]}×${row[5]} mm, a common passport window — not a copied gazette. File-size caps are not listed because this row does not have a verified KB limit. Confirm the current embassy leaflet before you print.`,
     },
     {
       q: "Is my photo uploaded?",

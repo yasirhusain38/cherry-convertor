@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Search",
   description: "Search Cherry Converter: image tools, finance calculators, country hubs, and regions.",
   alternates: { canonical: "/search" },
+  robots: { index: false, follow: true },
 };
 
 export default function SearchPage() {

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RegionCountries } from "@/components/RegionCountries";
 import { countriesInRegion, getRegion, REGIONS } from "@/data/regions";
 
@@ -39,6 +40,13 @@ export default async function RegionPage({
     <>
       <section className="border-b border-[var(--line)]">
         <div className="container-page py-14">
+          <Breadcrumbs
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Regions", href: "/regions" },
+              { label: region.name },
+            ]}
+          />
           <p className="label">Region</p>
           <h1 className="display mt-4 text-5xl md:text-7xl">{region.name}</h1>
           <p className="mt-6 max-w-xl text-base leading-7 text-[var(--ink-soft)]">{region.blurb}</p>

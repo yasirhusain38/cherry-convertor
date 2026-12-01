@@ -91,7 +91,9 @@ export function CountryCatalog({
                     <td className="py-3 pr-4">
                       {spec.widthPx ?? "—"} × {spec.heightPx ?? "—"}
                     </td>
-                    <td className="py-3 pr-4">{spec.maxKB ? `${spec.maxKB} KB` : "—"}</td>
+                    <td className="py-3 pr-4">
+                      {spec.maxKB ? `${spec.minKB ? `${spec.minKB}–` : ""}${spec.maxKB} KB` : "UNVERIFIED"}
+                    </td>
                     <td className="py-3">{spec.backgroundLabel}</td>
                   </tr>
                 ))}

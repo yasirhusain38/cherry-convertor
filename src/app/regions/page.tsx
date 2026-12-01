@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageIntro } from "@/components/PageIntro";
 import { RegionsExplorer } from "@/components/RegionsExplorer";
 
@@ -16,7 +17,9 @@ export default function RegionsPage() {
         kicker="Regions"
         title="Tools by region"
         lede="Country hubs for passport, visa, licence, and ID photos — grouped so you can find the right millimetres."
-      />
+      >
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Regions" }]} />
+      </PageIntro>
       <RegionsExplorer />
     </>
   );
