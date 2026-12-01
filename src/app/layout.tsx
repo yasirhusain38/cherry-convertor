@@ -65,6 +65,10 @@ export const metadata: Metadata = {
   },
 };
 
+// Monetag Multitag loader. Kept verbatim from the Monetag dashboard snippet.
+const MONETAG_MULTITAG =
+  "(function(s){s.dataset.zone='12396062',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))";
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -72,6 +76,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${instrument.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-bg text-ink">
+        {/* Monetag Multitag — renders as a real <script> tag in the HTML source, which is what Monetag's verification reads. */}
+        <script
+          id="monetag-multitag"
+          dangerouslySetInnerHTML={{ __html: MONETAG_MULTITAG }}
+        />
         <SiteJsonLd />
         <GoogleAnalytics />
         <PushServiceWorker />
